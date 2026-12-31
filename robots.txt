@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimmethemony-lab.github.io/korea-license-exchange/sitemap.xml
